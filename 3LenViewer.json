@@ -1,17 +1,17 @@
 {
-    "version":  "1.05",
-    "file":  "3LenViewer_MP1.05_2026_1222.exe",
-    "size":  65139655,
-    "sha256":  "e388b4b60154b665e09d302105d30f89a970cde7920b76470954bd624e0e3ef2",
-    "published_at":  "2026-12-22T23:24:45+08:00",
+    "version":  "1.0.5",
+    "file":  "3LenViewer_MP_1.0.5_20261223.exe",
+    "size":  65139445,
+    "sha256":  "af9769989e33aac3bbb072c83314622d4e79f3106d5064b91585f3b6f36c9a58",
+    "published_at":  "2026-12-23T00:02:13+08:00",
     "mirrors":  [
                     {
                         "name":  "gitee",
-                        "url":  "https://gitee.com/samlau7978/vesee-go/releases/download/3LenViewer-v1.05/3LenViewer_MP1.05_2026_1222.exe"
+                        "url":  "https://gitee.com/samlau7978/vesee-go/releases/download/3LenViewer-v1.0.5/3LenViewer_MP_1.0.5_20261223.exe"
                     },
                     {
                         "name":  "github",
-                        "url":  "https://github.com/samlau7978-png/vesee-go/releases/download/3LenViewer-v1.05/3LenViewer_MP1.05_2026_1222.exe"
+                        "url":  "https://github.com/samlau7978-png/vesee-go/releases/download/3LenViewer-v1.0.5/3LenViewer_MP_1.0.5_20261223.exe"
                     }
                 ]
 }
