@@ -1,17 +1,17 @@
 {
-    "version":  "1.0.6",
-    "file":  "Tombo360Viewer_V1.0.6_2026_0411.exe",
-    "size":  47960111,
-    "sha256":  "385485fd58b1026325b0bd49e035092326ff906350a58a51e84ff6c46aa3c5a9",
-    "published_at":  "2026-11-11T23:08:58+08:00",
+    "version":  "1.0.7",
+    "file":  "Tombo360Viewer_V1.0.7_2026_1224.exe",
+    "size":  48944703,
+    "sha256":  "1338f37103a07db6beea4b92c78ab930961023fd3ef2de8f2eb5cf2d4c4c08c7",
+    "published_at":  "2026-12-24T11:36:26+08:00",
     "mirrors":  [
                     {
                         "name":  "gitee",
-                        "url":  "https://gitee.com/samlau7978/vesee-go/releases/download/Tombo360-v1.0.6/Tombo360Viewer_V1.0.6_2026_0411.exe"
+                        "url":  "https://gitee.com/samlau7978/vesee-go/releases/download/Tombo360-v1.0.7/Tombo360Viewer_V1.0.7_2026_1224.exe"
                     },
                     {
                         "name":  "github",
-                        "url":  "https://github.com/samlau7978-png/vesee-go/releases/download/Tombo360-v1.0.6/Tombo360Viewer_V1.0.6_2026_0411.exe"
+                        "url":  "https://github.com/samlau7978-png/vesee-go/releases/download/Tombo360-v1.0.7/Tombo360Viewer_V1.0.7_2026_1224.exe"
                     }
                 ]
 }
