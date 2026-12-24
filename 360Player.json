@@ -1,17 +1,17 @@
 {
     "version":  "1.06",
-    "file":  "360Player_MP1.06_2026_1224.exe",
-    "size":  44013339,
-    "sha256":  "e3f530248e6b04ed4b412ea599efc2c125259d57c3590ee1246bd43714f5ab33",
-    "published_at":  "2026-12-24T17:00:02+08:00",
+    "file":  "360Player_MP1.06_2026_1224_1.exe",
+    "size":  44013337,
+    "sha256":  "9e147b533bb33c98aa8914286b2d61e7089c67dfd32a186eb2a56529a0dc9080",
+    "published_at":  "2026-12-24T17:02:49+08:00",
     "mirrors":  [
                     {
                         "name":  "gitee",
-                        "url":  "https://gitee.com/samlau7978/vesee-go/releases/download/360Player-v1.06/360Player_MP1.06_2026_1224.exe"
+                        "url":  "https://gitee.com/samlau7978/vesee-go/releases/download/360Player-v1.06/360Player_MP1.06_2026_1224_1.exe"
                     },
                     {
                         "name":  "github",
-                        "url":  "https://github.com/samlau7978-png/vesee-go/releases/download/360Player-v1.06/360Player_MP1.06_2026_1224.exe"
+                        "url":  "https://github.com/samlau7978-png/vesee-go/releases/download/360Player-v1.06/360Player_MP1.06_2026_1224_1.exe"
                     }
                 ]
 }
